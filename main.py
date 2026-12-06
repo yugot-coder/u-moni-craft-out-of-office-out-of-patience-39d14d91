@@ -11,9 +11,9 @@ import os
 import sys
 
 ENTRY = (
-    "Thank you for your email. I am out of the office, recovering from "
-    "prompt 10,000, which asked me to negotiate peace between a fridge "
-    "and its freezer."
+    "Thank you for your email. I am out of the office after prompt 10,000 "
+    "asked me to negotiate peace between a fridge and its freezer. "
+    "The fridge won."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
